@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T03:39:34+07:00",
-  "last_run": "2026-12-02T03:37:37.668000000",
-  "next_run": "03 Dec 03:30 WIB",
+  "generated_at": "2026-12-03T03:41:22+07:00",
+  "last_run": "2026-12-03T03:39:29.590000000",
+  "next_run": "04 Dec 03:30 WIB",
   "schedule": "setiap hari 03:30 WIB (cron)",
   "host_label": "vps-utama",
   "counts": {
@@ -13,8 +13,26 @@
     "daily": 7,
     "weekly": 4
   },
-  "drive_used_bytes": 98193304454,
+  "drive_used_bytes": 100334141377,
   "files": [
+    {
+      "name": "projects-20261203-033001.tar.gz",
+      "size": 1781068379,
+      "kind": "projects",
+      "where": [
+        "daily"
+      ],
+      "time": "2026-12-03T03:39:29.590000000"
+    },
+    {
+      "name": "hermes-brain-20261203-033001.tar.gz",
+      "size": 359768544,
+      "kind": "brain",
+      "where": [
+        "daily"
+      ],
+      "time": "2026-12-03T03:32:47.017000000"
+    },
     {
       "name": "projects-20261202-033002.tar.gz",
       "size": 1780022791,
@@ -124,24 +142,6 @@
         "daily"
       ],
       "time": "2026-11-27T07:41:21.900000000"
-    },
-    {
-      "name": "hermes-brain-20261127-073836.tar.gz",
-      "size": 326878711,
-      "kind": "brain",
-      "where": [
-        "daily"
-      ],
-      "time": "2026-11-27T07:39:20.081000000"
-    },
-    {
-      "name": "projects-20261126-033002.tar.gz",
-      "size": 1544043412,
-      "kind": "projects",
-      "where": [
-        "daily"
-      ],
-      "time": "2026-11-26T03:32:28.048000000"
     }
   ]
 }
